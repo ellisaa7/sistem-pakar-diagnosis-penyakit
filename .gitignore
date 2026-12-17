@@ -1,0 +1,16 @@
+
+# Virtual Environment
+.venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Database lokal
+riwayat.db
+
+# File rahasia
+.streamlit/secrets.toml
+
+# File sementara
+*.log

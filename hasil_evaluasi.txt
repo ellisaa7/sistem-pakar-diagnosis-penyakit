@@ -1,0 +1,70 @@
+
+HASIL EVALUASI SISTEM PAKAR DIAGNOSIS PENYAKIT SEDERHANA
+
+A. EVALUASI RULE-BASED
+
+Jumlah pengujian       : 5
+Pengujian berhasil     : 5
+Pengujian gagal        : 0
+Akurasi pengujian      : 100.00%
+
+Rincian pengujian:
+1. Common Cold              : BERHASIL
+2. Rinitis Alergi            : BERHASIL
+3. Dispepsia                 : BERHASIL
+4. Tidak Ada Kecocokan       : BERHASIL
+5. Gejala Tumpang Tindih     : BERHASIL
+
+
+B. EVALUASI FUZZY LOGIC
+
+1. Pengujian Tingkat Ringan
+   Status       : BERHASIL
+   Skor         : 3.36
+   Kategori     : Ringan
+
+2. Pengujian Tingkat Sedang
+   Status       : BERHASIL
+   Skor         : 5.00
+   Kategori     : Sedang
+
+3. Pengujian Tingkat Berat
+   Status       : BERHASIL
+   Skor         : 6.64
+   Kategori     : Berat
+
+4. Konsistensi Kenaikan Skor
+   Status       : BERHASIL
+
+5. Total Pengujian Fuzzy
+   Berhasil     : 3 dari 3
+
+6. Pengujian Input Kosong
+   Status       : BERHASIL
+
+
+C. KESIMPULAN
+
+Berdasarkan hasil pengujian, sistem pakar diagnosis
+penyakit sederhana berhasil menjalankan dua metode
+Artificial Intelligence, yaitu Rule-Based dan Fuzzy Logic
+menggunakan metode Sugeno.
+
+Metode Rule-Based berhasil mencocokkan gejala pengguna
+dengan aturan yang terdapat dalam Knowledge Base.
+
+Metode Fuzzy Logic berhasil mengolah tingkat keparahan
+gejala dan menghasilkan kategori Ringan, Sedang, dan Berat
+sesuai parameter yang telah ditentukan.
+
+Seluruh skenario pengujian fungsional yang dilakukan
+berhasil sesuai dengan hasil yang diharapkan.
+
+D. CATATAN
+
+Hasil evaluasi merupakan pengujian fungsional terhadap
+prototipe aplikasi. Nilai akurasi 100% bukan merupakan
+akurasi diagnosis medis atau bukti validasi klinis.
+
+Aplikasi ini dibuat untuk keperluan edukasi dan tidak
+menggantikan pemeriksaan tenaga kesehatan.
